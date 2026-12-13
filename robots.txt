@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://super-car-rent-a-car-ajman.vercel.app/sitemap.xml
